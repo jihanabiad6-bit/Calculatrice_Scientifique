@@ -1,0 +1,15 @@
+# Exécutables et objets
+*.exe
+*.o
+*.obj
+*.out
+
+# Fichiers d'IDE
+.vscode/
+.vs/
+*.cbp
+*.layout
+*.depend
+
+# Divers
+*.log
